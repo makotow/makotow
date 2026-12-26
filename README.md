@@ -12,10 +12,10 @@ I design cloud and AI architectures for financial services and other regulated i
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [AI Agentのキャパシティプランニング — 100件のジョブで状態確認APIの負荷を比べる](https://blog.makotow.net/2026/12/26/agent-capacity-planning/)
 - [米銀のAIエージェント規約から考える認証・認可と委任アーキテクチャ — パスワード共有の限界と署名付き委任](https://blog.makotow.net/2026/11/29/us-banks-ai-agent-delegation-auth/)
 - [AI Agent Skillsのセキュリティ設計 — Claude Codeの実行制御アップデートから考える4層防御と運用](https://blog.makotow.net/2026/11/29/ai-agent-skills-security-design/)
 - [ハーネスの継続改善には「なぜ変えてどうなったか」の記憶が要る — 『Self-Improvement Memory Enables Continual Recursive Self-Improvement』を読んでみた](https://blog.makotow.net/2026/11/25/self-improvement-memory-crsi/)
-- [GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance — AI Agentのハーネス自己改善を壊さない設計](https://blog.makotow.net/2026/11/24/guard-regret-guided-harness-rsi/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Languages and Tools
