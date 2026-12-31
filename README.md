@@ -12,10 +12,10 @@ I design cloud and AI architectures for financial services and other regulated i
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [MCPの応答が消えたとき、もう一度呼んでよいか — 二重実行を防ぐ操作IDと状態照会](https://blog.makotow.net/2026/12/31/mcp-retry-idempotency/)
+- [並列Agentをどこで待たせるか — KVキャッシュ不足を入口制限で防ぐと、誰の待ち時間が縮むのか](https://blog.makotow.net/2026/12/31/agent-inference-queue/)
 - [AI Agentのキャパシティプランニング — 100件のジョブで状態確認APIの負荷を比べる](https://blog.makotow.net/2026/12/26/agent-capacity-planning/)
 - [米銀のAIエージェント規約から考える認証・認可と委任アーキテクチャ — パスワード共有の限界と署名付き委任](https://blog.makotow.net/2026/11/29/us-banks-ai-agent-delegation-auth/)
-- [AI Agent Skillsのセキュリティ設計 — Claude Codeの実行制御アップデートから考える4層防御と運用](https://blog.makotow.net/2026/11/29/ai-agent-skills-security-design/)
-- [ハーネスの継続改善には「なぜ変えてどうなったか」の記憶が要る — 『Self-Improvement Memory Enables Continual Recursive Self-Improvement』を読んでみた](https://blog.makotow.net/2026/11/25/self-improvement-memory-crsi/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Languages and Tools
